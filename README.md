@@ -4,6 +4,8 @@
 
 <a href="./Nelin-Danila-DevOps-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-English-2ea44f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV in English (PDF)"></a>
 <a href="./Nelin-Danila-DevOps-CV.pdf"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-Russian-2ea44f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV in Russian (PDF)"></a>
+<a href="https://t.me/spaster"><img src="https://img.shields.io/badge/Telegram-@spaster-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="mailto:nelindanila7@gmail.com"><img src="https://img.shields.io/badge/Email-nelindanila7@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 Moscow, hybrid or remote · English B2
 
@@ -96,6 +98,6 @@ An internal service for product teams: roll features out to a share of users, co
 
 <div align="center">
 
-**[CV in English (PDF)](./Nelin-Danila-DevOps-CV-EN.pdf)** · [CV in Russian (PDF)](./Nelin-Danila-DevOps-CV.pdf)
+**[CV in English (PDF)](./Nelin-Danila-DevOps-CV-EN.pdf)** · [CV in Russian (PDF)](./Nelin-Danila-DevOps-CV.pdf) · [Telegram](https://t.me/spaster) · [nelindanila7@gmail.com](mailto:nelindanila7@gmail.com)
 
 </div>
